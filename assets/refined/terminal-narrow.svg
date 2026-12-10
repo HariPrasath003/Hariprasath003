@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="185" viewBox="0 0 312 185" role="img" aria-labelledby="title description">
+  <title id="title">Terminal session</title>
+  <desc id="description">whoami: Hariprasath R. current-role: Developer @ Wipro. environment: Mainframe Engineering. location: Bengaluru, India. personal-lab: Android / Desktop / Web / Creative Coding. status: Building software beyond the mainframe..</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+    @keyframes read { from { opacity:0; } to { opacity:1; } }
+    @keyframes blink { 50% { opacity:.18; } }
+    @media (prefers-reduced-motion:no-preference) {
+      .entry { animation:read 150ms ease-out var(--delay) both; }
+      .cursor { animation:read 120ms 620ms both, blink 1200ms step-end 750ms 3; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="311" height="184" rx="7.5" fill="#08090B" stroke="#25282E"/>
+  <path d="M1 29L311 29" stroke="#25282E"/>
+  <g fill="#999FA9" aria-hidden="true"><circle cx="14" cy="16" r="2.25" opacity=".64"/><circle cx="24" cy="16" r="2.25" opacity=".39"/><circle cx="34" cy="16" r="2.25" opacity=".28"/></g>
+  <text x="49" y="20" font-size="11.5" class="mono muted">hariprasath ~/profile</text>
+  <g class="entry" style="--delay:0ms">
+    <text x="14" y="45" font-size="12.5" class="mono accent">$ whoami</text>
+    <text x="127" y="45" font-size="12.5" class="mono">Hariprasath R</text>
+  </g>
+  <g class="entry" style="--delay:100ms">
+    <text x="14" y="63" font-size="12.5" class="mono accent">$ current-role</text>
+    <text x="127" y="63" font-size="12.5" class="mono">Developer @ Wipro</text>
+  </g>
+  <g class="entry" style="--delay:200ms">
+    <text x="14" y="81" font-size="12.5" class="mono accent">$ environment</text>
+    <text x="127" y="81" font-size="12.5" class="mono">Mainframe Engineering</text>
+  </g>
+  <g class="entry" style="--delay:300ms">
+    <text x="14" y="99" font-size="12.5" class="mono accent">$ location</text>
+    <text x="127" y="99" font-size="12.5" class="mono">Bengaluru, India</text>
+  </g>
+  <g class="entry" style="--delay:400ms">
+    <text x="14" y="117" font-size="12.5" class="mono accent">$ personal-lab</text>
+    <text x="127" y="117" font-size="12.5" class="mono">Android / Desktop / Web</text>
+    <text x="127" y="133" font-size="12.5" class="mono">Creative Coding</text>
+  </g>
+  <g class="entry" style="--delay:500ms">
+    <text x="14" y="151" font-size="12.5" class="mono accent">$ status</text>
+    <text x="127" y="151" font-size="12.5" class="mono">Building software beyond</text>
+    <text x="127" y="167" font-size="12.5" class="mono">the mainframe.</text>
+  </g>
+  <rect x="241" y="156" width="6" height="12" rx="1" fill="#71958E" class="cursor"/>
+</svg>

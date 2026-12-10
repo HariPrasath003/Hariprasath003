@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="96" viewBox="0 0 768 96" role="img" aria-labelledby="title description">
+  <title id="title">GymOS</title>
+  <desc id="description">Track workouts, sets, reps, rest timers and training progress. Private project. Kotlin / Jetpack Compose / Room.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="767" height="95" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <g transform="translate(18 17)" aria-hidden="true"><path d="M6 7h4v12H6Zm8 0h4v12h-4ZM2 10h4v6H2Zm16 0h4v6h-4ZM10 13h4" fill="none" stroke="#999FA9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="56" y="29" font-size="18" class="medium">GymOS</text>
+  <g transform="translate(739 17)" fill="none" stroke="#999FA9" stroke-width="1.25" stroke-linecap="round" opacity=".8" aria-hidden="true"><path d="M4 7V5a3 3 0 0 1 6 0v2m-3 3v2"/><rect x="2.5" y="7" width="9" height="7" rx="1.4"/></g>
+  <text x="56" y="51" font-size="14" class="muted">Track workouts, sets, reps, rest timers and training progress.</text>
+  <text x="56" y="74" font-size="12" class="accent">Kotlin / Jetpack Compose / Room</text>
+</svg>

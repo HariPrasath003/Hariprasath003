@@ -48,8 +48,10 @@ jobs:
           (
             cd "$RUNNER_TEMP/profile-graphics"
             cp -- "${files[@]}" "$destination/"
+            cp -- statistics-v2.svg "$destination/statistics.svg"
+            cp -- contribution-snake-v2.svg "$destination/contribution-snake.svg"
           )
-          git -C "$destination" add -- "${files[@]}"
+          git -C "$destination" add -- "${files[@]}" statistics.svg contribution-snake.svg
           if git -C "$destination" diff --cached --quiet; then
             echo "Generated graphics are already current."
             exit 0

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="140" viewBox="0 0 312 140" role="img" aria-labelledby="title description">
+  <title id="title">Mainframe toolkit</title>
+  <desc id="description">Programming: COBOL / PL/I / JCL. Data &amp; transactions: DB2 / VSAM / IMS / CICS. Operations &amp; scheduling: Control-M / SDSF. Environments: TSO/ISPF / Unix / Linux. Issue tracking: Jira.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="311" height="139" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <text x="14" y="23" font-size="12.5" class="muted">Programming</text>
+  <text x="147" y="23" font-size="12.3" class="mono">COBOL / PL/I / JCL</text>
+  <path d="M14 31L298 31" stroke="#25282E"/>
+  <text x="14" y="47" font-size="12.5" class="muted">Data &amp; transactions</text>
+  <text x="147" y="47" font-size="12.3" class="mono">DB2 / VSAM / IMS / CICS</text>
+  <path d="M14 55L298 55" stroke="#25282E"/>
+  <text x="14" y="71" font-size="12.5" class="muted">Ops &amp; scheduling</text>
+  <text x="147" y="71" font-size="12.3" class="mono">Control-M / SDSF</text>
+  <path d="M14 79L298 79" stroke="#25282E"/>
+  <text x="14" y="95" font-size="12.5" class="muted">Environments</text>
+  <text x="147" y="95" font-size="12.3" class="mono">TSO/ISPF / Unix / Linux</text>
+  <path d="M14 103L298 103" stroke="#25282E"/>
+  <text x="14" y="119" font-size="12.5" class="muted">Issue tracking</text>
+  <text x="147" y="119" font-size="12.3" class="mono">Jira</text>
+</svg>

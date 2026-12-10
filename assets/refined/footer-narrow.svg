@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="55" viewBox="0 0 312 55" role="img" aria-labelledby="title description">
+  <title id="title">End of session</title>
+  <desc id="description">End of session. System ready for next challenge.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+    @keyframes blink { 50% { opacity:.2; } }
+    @media (prefers-reduced-motion:no-preference) { .cursor { animation:blink 1300ms step-end 3; } }
+  </style>
+  <rect x=".5" y=".5" width="311" height="54" rx="7.5" fill="#08090B" stroke="#25282E"/>
+  <text x="15" y="23" font-size="13" class="mono">&gt; End of session</text>
+  <text x="15" y="41" font-size="10.7" class="mono muted">System ready for next challenge</text>
+  <rect x="224" y="32" width="5" height="10" rx="1" fill="#71958E" class="cursor"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="210" viewBox="0 0 768 210" role="img" aria-labelledby="title description">
+  <title id="title">Hariprasath</title>
+  <desc id="description">Root at Hariprasath, system online. Hariprasath, Wipro in Bengaluru, India. COBOL, JCL and PL/I. Personal lab: Android, Windows and web.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+    @keyframes orbit { to { transform:rotate(360deg); } }
+    @media (prefers-reduced-motion:no-preference) { .orbit { animation:orbit 32s linear 3; } }
+  </style>
+  <defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" fill="none" stroke="#25282E"/></pattern></defs>
+  <rect x=".5" y=".5" width="767" height="209" rx="7.5" fill="#08090B" stroke="#25282E"/>
+  <rect x="520" y="10" width="234" height="190" fill="url(#grid)" opacity=".44"/>
+  <g transform="translate(638 104) scale(1)" aria-hidden="true">
+    <circle r="70" fill="none" stroke="#25282E" stroke-width="1"/>
+    <g class="orbit">
+      <circle r="77" fill="none" stroke="#71958E" stroke-opacity=".54" stroke-width="1.15" stroke-dasharray="44 42 20 378"/>
+      <circle cx="0" cy="-77" r="2" fill="#71958E" opacity=".66"/>
+    </g>
+    <path d="M-63 0h7m112 0h7M0-63v7m0 112v7" fill="none" stroke="#25282E"/>
+    <g transform="translate(0 22)">
+      <path d="M-43 0L0-19 43 0 0 19Z" fill="#101216" stroke="#25282E" stroke-opacity="1"/>
+
+    </g>
+    <g transform="translate(0 13)">
+      <path d="M-43 0L0-19 43 0 0 19Z" fill="#101216" stroke="#25282E" stroke-opacity="1"/>
+
+    </g>
+    <g transform="translate(0 4)">
+      <path d="M-43 0L0-19 43 0 0 19Z" fill="#101216" stroke="#25282E" stroke-opacity="1"/>
+
+    </g>
+    <g transform="translate(0 -5)">
+      <path d="M-43 0L0-19 43 0 0 19Z" fill="#101216" stroke="#71958E" stroke-opacity="0.75"/>
+      <path d="M-21 0L0-10 21 0 0 10Z" fill="#71958E" fill-opacity=".11" stroke="#71958E" stroke-opacity=".28"/>
+    </g>
+  </g>
+  <text x="26" y="34" font-size="12" class="mono accent">ROOT@HARIPRASATH:~$ SYSTEM ONLINE</text>
+  <text x="24" y="95" font-size="43" class="medium">HARIPRASATH</text>
+  <text x="26" y="126" font-size="15" class="muted">Wipro / Bengaluru, IN</text>
+  <text x="26" y="153" font-size="13" class="mono">COBOL + JCL + PL/I</text>
+  <text x="26" y="183" font-size="11.5" class="mono muted">Personal lab / Android / Windows / Web</text>
+</svg>

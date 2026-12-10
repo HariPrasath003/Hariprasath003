@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="172" viewBox="0 0 312 172" role="img" aria-labelledby="title description">
+  <title id="title">Modern development toolkit</title>
+  <desc id="description">Languages: Kotlin / Java / JavaScript / C#. Frameworks &amp; technologies: Jetpack Compose / Room / DataStore, Spring Framework / .NET / WPF, Three.js / MediaPipe / Web Audio. Development tools: Git / GitHub / Android Studio / VS Code, Gradle / Vite / ADB.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="311" height="171" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <text x="14" y="21" font-size="12.5" class="muted">Languages</text>
+  <text x="14" y="37" font-size="13.1">Kotlin / Java / JavaScript / C#</text>
+  <path d="M14 44L298 44" stroke="#25282E"/>
+  <text x="14" y="59" font-size="12.5" class="muted">Frameworks &amp; technologies</text>
+  <text x="14" y="75" font-size="13.1">Jetpack Compose / Room / DataStore</text>
+  <text x="14" y="91" font-size="13.1">Spring Framework / .NET / WPF</text>
+  <text x="14" y="107" font-size="13.1">Three.js / MediaPipe / Web Audio</text>
+  <path d="M14 114L298 114" stroke="#25282E"/>
+  <text x="14" y="126" font-size="12.5" class="muted">Development tools</text>
+  <text x="14" y="142" font-size="13.1">Git / GitHub / Android Studio / VS Code</text>
+  <text x="14" y="158" font-size="13.1">Gradle / Vite / ADB</text>
+</svg>

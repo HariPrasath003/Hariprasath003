@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="96" viewBox="0 0 768 96" role="img" aria-labelledby="title description">
+  <title id="title">WaveHome</title>
+  <desc id="description">Custom Android TV launcher that groups apps by category. Private project. Kotlin / Android View APIs.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="767" height="95" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <g transform="translate(18 17)" aria-hidden="true"><path d="M2 8h20v13H2Zm6 16h8m-4-3v3M7 13h4v4H7Zm7 0h3m-3 4h3m-9-9 4-4 4 4" fill="none" stroke="#999FA9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="56" y="29" font-size="18" class="medium">WaveHome</text>
+  <g transform="translate(739 17)" fill="none" stroke="#999FA9" stroke-width="1.25" stroke-linecap="round" opacity=".8" aria-hidden="true"><path d="M4 7V5a3 3 0 0 1 6 0v2m-3 3v2"/><rect x="2.5" y="7" width="9" height="7" rx="1.4"/></g>
+  <text x="56" y="51" font-size="14" class="muted">Custom Android TV launcher that groups apps by category.</text>
+  <text x="56" y="74" font-size="12" class="accent">Kotlin / Android View APIs</text>
+</svg>

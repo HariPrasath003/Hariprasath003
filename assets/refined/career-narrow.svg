@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="138" viewBox="0 0 312 138" role="img" aria-labelledby="title description">
+  <title id="title">Career timeline</title>
+  <desc id="description">Wipro, Developer. March 2026 to present. Bengaluru, India. Full-time, hybrid. Mainframe development. Infosys Springboard, Java Software Developer Intern. March to June 2024. Remote. Java Full Stack and Spring Framework.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="311" height="137" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <path d="M16.5 24V86" stroke="#25282E"/>
+  <circle cx="16.5" cy="23" r="3" fill="#71958E"/><circle cx="16.5" cy="85" r="3" fill="#101216" stroke="#71958E"/>
+  <text x="28" y="26" font-size="16" class="medium">Wipro</text>
+  <text x="299" y="25" font-size="11.5" class="muted" text-anchor="end">Mar 2026–present</text>
+  <text x="28" y="44" font-size="13.5">Developer · Mainframe development</text>
+  <text x="28" y="61" font-size="12.5" class="muted">Bengaluru, India · Full-time · Hybrid</text>
+  <path d="M28 73L298 73" stroke="#25282E"/>
+  <text x="28" y="90" font-size="16" class="medium">Infosys Springboard</text>
+  <text x="299" y="89" font-size="11.5" class="muted" text-anchor="end">Mar–Jun 2024</text>
+  <text x="28" y="108" font-size="13.5">Java Software Developer Intern</text>
+  <text x="28" y="125" font-size="12.5" class="muted">Remote · Java Full Stack · Spring Framework</text>
+</svg>

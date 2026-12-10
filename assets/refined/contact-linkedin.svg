@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="32" viewBox="0 0 106 32" role="img" aria-labelledby="title description">
+  <title id="title">LinkedIn</title>
+  <desc id="description">LinkedIn profile for Hariprasath R.</desc>
+  <style>
+    text { font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; fill:#D4D7DC; }
+    .mono { font-family:'JetBrains Mono',Consolas,monospace; }
+    .muted { fill:#999FA9; }
+    .accent { fill:#71958E; }
+    .medium { font-weight:600; }
+  </style>
+  <rect x=".5" y=".5" width="105" height="31" rx="7.5" fill="#101216" stroke="#25282E"/>
+  <g transform="translate(8 6)"><path d="M4 7v9m0-13v.2M9 7v9m0-5a4 4 0 0 1 8 0v5" fill="none" stroke="#999FA9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="32" y="20.5" font-size="13" class="muted">LinkedIn</text>
+  <path d="M87 12h7v7m0-7-8 8" fill="none" stroke="#71958E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
