@@ -1,29 +1,47 @@
-![MasterHead](https://blog.hubspot.com/hs-fs/hubfs/7a8f8d634013568124e130728834d47a.gif?width=1500&name=7a8f8d634013568124e130728834d47a.gif)
-<h1 align="center">Hi 👋, I'm Hariprasath</h1>
-<h3 align="center">Computer Science Engineering Student | Passionate about Technology</h3>
-<img align = "right" alt="coding" width="400" src= "https://camo.githubusercontent.com/19db51af5f90f1b152bc0b9078f5fe97053955be5074f03f17019c70345bdcdb/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hariprasath003&label=Profile%20views&color=0e75b6&style=flat" alt="hariprasath003" /> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,55:153B59,100:6742B8&height=175&text=HARIPRASATH%20R&fontSize=48&fontColor=E6FBFF&fontAlignY=40&desc=DEVELOPER%20%2F%2F%20BENGALURU&descAlignY=62" alt="Hariprasath R — Developer in Bengaluru" />
 
-- 🔭 I’m currently working on **Linux and Cloud **
- 
-- 🌱 I’m currently learning **Java,Cloud and Linux**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1800&color=39EBD4&center=true&vCenter=true&width=560&lines=%24+whoami+%3E+Developer+at+Wipro;%24+run+%3E+Android+%2F+Windows+%2F+Web;%24+input+%3E+hand+gestures+%2F+output+%3E+3D+effects" alt="Developer at Wipro building for Android, Windows and the web" />
 
-- 💬 Ask me about **Programming,DSA and Linux**
+[LinkedIn](https://www.linkedin.com/in/hariprasath15/)　·　[Public repositories](https://github.com/HariPrasath003?tab=repositories)
 
-- 📫 How to reach me **hariprasath1115@gmail.com**
+</div>
 
-- ⚡ Fun fact **I am Funny**
+## `01 / whoami`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/https://twitter.com/01_hari_hp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://twitter.com/01_hari_hp" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/hariprasath15/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/hariprasath15/" height="30" width="40" /></a>
-</p>
+I'm Hariprasath, a developer at **Wipro** in Bengaluru. I build tools for routines I know well: logging a set at the gym, importing expenses from notes, or controlling my TV from a laptop. For fun, I turn webcam gestures into real-time 3D effects.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+## `02 / ls ~/projects`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hariprasath003&show_icons=true&locale=en&layout=compact" alt="hariprasath003" /></p>
+| Personal project | What it does | Built with |
+| :--- | :--- | :--- |
+| **ShinobiFX** | Maps hand movements captured by a webcam to interactive 3D effects. | Three.js · MediaPipe · Web Audio |
+| **WaveConnect** | Controls an Android TV from Windows and manages wallpaper transfers. | C# · WPF · ADB · Kotlin |
+| **WaveHome** | Organizes TV apps into categories on a custom home screen. | Kotlin · Android Views |
+| **GymOS** | Tracks sets, reps, rest intervals and progress across workouts. | Kotlin · Compose · Room |
+| **MoneyOS** | Imports expense notes and organizes spending by day. | Kotlin · Room · DataStore |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hariprasath003&show_icons=true&locale=en" alt="hariprasath003" /></p>
+<sub>Source code for these five personal projects is private.</sub>
+
+## `03 / env`
+
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,cs,js,androidstudio,spring,dotnet,threejs,vite,git&theme=dark&perline=5" alt="Kotlin, Java, C#, JavaScript, Android Studio, Spring, .NET, Three.js, Vite and Git" /></p>
+
+## `04 / history`
+
+```console
+$ career --newest-first
+2026-03 → present   Wipro                 Developer
+2024-03 → 2024-06   Infosys Springboard   Java Software Developer Intern
+```
+
+<div align="center">
+
+**Building something that connects software with a physical device?**
+
+[Let's talk on LinkedIn](https://www.linkedin.com/in/hariprasath15/)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,55:153B59,100:6742B8&height=75&section=footer" alt="" />
+
+</div>
