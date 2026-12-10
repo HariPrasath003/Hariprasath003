@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 355" width="672" height="355" role="img" aria-labelledby="title description">
+  <title id="title">Public GitHub statistics</title>
+  <desc id="description">Public repos: 17, Stars received: 1, Followers: 9, Contributions: 4, Current streak: 0d, Longest streak: 1d. Contribution period: 2025-12-10 to 2026-12-09 (UTC). Updated 2026-12-10 UTC. Top languages by detected code bytes: Java, Jupyter Notebook, HTML, CSS, JavaScript.</desc>
+  <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#10242D"/><stop offset="1" stop-color="#080F17"/></linearGradient></defs>
+  <style>
+    text { font-family:Consolas,'Liberation Mono',monospace; }
+    
+  </style>
+  <rect x="1" y="1" width="670" height="353" rx="16" fill="url(#surface)" stroke="#28464F" stroke-width="2"/>
+  <path d="M17 1h86l15 9h36m475 344h25q16 0 16-16v-18" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".6"/>
+  <text x="20" y="37" font-size="25" fill="#EDF7FF" font-weight="bold">PUBLIC GITHUB ACTIVITY</text>
+  <text x="651" y="35" font-size="17" fill="#91AABD" text-anchor="end">UPDATED 2026-12-10</text>
+  <rect x="19" y="58" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="31" y="82" font-size="20" fill="#91AABD">Public repos</text>
+  <text x="31" y="118" font-size="32" fill="#69EFD9" font-weight="bold">17</text>
+  <rect x="232" y="58" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="244" y="82" font-size="20" fill="#91AABD">Stars received</text>
+  <text x="244" y="118" font-size="32" fill="#69EFD9" font-weight="bold">1</text>
+  <rect x="445" y="58" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="457" y="82" font-size="20" fill="#91AABD">Followers</text>
+  <text x="457" y="118" font-size="32" fill="#69EFD9" font-weight="bold">9</text>
+  <rect x="19" y="143" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="31" y="167" font-size="20" fill="#91AABD">Contributions</text>
+  <text x="31" y="203" font-size="32" fill="#FFBA75" font-weight="bold">4</text>
+  <rect x="232" y="143" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="244" y="167" font-size="20" fill="#91AABD">Current streak</text>
+  <text x="244" y="203" font-size="32" fill="#FFBA75" font-weight="bold">0d</text>
+  <rect x="445" y="143" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>
+  <text x="457" y="167" font-size="20" fill="#91AABD">Longest streak</text>
+  <text x="457" y="203" font-size="32" fill="#FFBA75" font-weight="bold">1d</text>
+  <text x="20" y="242" font-size="21" fill="#EDF7FF">Contributions · 2025-12-10 to 2026-12-09 UTC</text>
+  <text x="20" y="265" font-size="19" fill="#91AABD">Stars and languages exclude forks.</text>
+  <text x="20" y="291" font-size="21" fill="#69EFD9">Top languages by detected code bytes</text>
+  <text x="20" y="319" font-size="21" fill="#EDF7FF">Java  /  Jupyter Notebook  /  HTML  /  CSS</text>
+  <text x="20" y="344" font-size="21" fill="#EDF7FF">JavaScript</text>
+</svg>
