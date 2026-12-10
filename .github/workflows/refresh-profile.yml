@@ -1,0 +1,56 @@
+name: Refresh profile graphics
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-generated-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'HariPrasath003/Hariprasath003' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate public profile graphics
+        env:
+          PROFILE_GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/refresh_profile.py "$RUNNER_TEMP/profile-graphics"
+
+      - name: Publish changed graphics
+        shell: bash
+        run: |
+          set -euo pipefail
+          destination="$RUNNER_TEMP/generated-assets"
+          branch="refs/heads/generated-assets"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git fetch --no-tags origin "$branch"
+            git worktree add --detach "$destination" FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            git worktree add --detach "$destination" HEAD
+            git -C "$destination" switch --orphan generated-assets
+          fi
+
+          cp -- "$RUNNER_TEMP/profile-graphics/statistics.svg" "$RUNNER_TEMP/profile-graphics/contribution-snake.svg" "$destination/"
+          git -C "$destination" add -- statistics.svg contribution-snake.svg
+          if git -C "$destination" diff --cached --quiet; then
+            echo "Generated graphics are already current."
+            exit 0
+          fi
+          git -C "$destination" -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh public profile graphics'
+          git -C "$destination" push origin "HEAD:$branch"

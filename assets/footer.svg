@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 91" width="672" height="91" role="img" aria-labelledby="title description">
+  <title id="title">End of session</title>
+  <desc id="description">End of session. System ready for next challenge.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#10242D"/><stop offset="1" stop-color="#080F17"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#69EFD9" stroke-opacity=".085"/></pattern>
+  </defs>
+  <style>
+    text{font-family:system-ui,sans-serif;fill:#EDF7FF}
+    .mono,.micro,.muted{font-family:Consolas,'Liberation Mono',monospace}
+    .mono{font-size:23px;font-weight:700}
+    .micro{font-size:17px;letter-spacing:1.3px;fill:#69EFD9}
+    .muted{font-size:21px;fill:#91AABD}
+    .body{font-size:24px}
+    .large{font-size:34px;font-weight:700}
+    .accent{fill:var(--accent,#69EFD9)}
+    @keyframes signal{to{stroke-dashoffset:-196}}
+    @keyframes blink{50%{opacity:.12}}
+    @media(prefers-reduced-motion:no-preference){.signal{animation:signal 5s linear 3}.cursor{animation:blink 1.2s steps(1,end) 5}}
+  </style>
+  <rect x="1" y="1" width="670" height="89" rx="16" fill="url(#surface)" stroke="#28464F" stroke-width="2"/>
+  <path d="M17 1H103l15 9h36" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".75"/>
+  <path d="M630 90h25q16 0 16-16v-18" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".5"/>
+  <path d="M16 24h60l14 14h39m-113 7h54l12 12h45M23 65h36l12 12h69m394-53h62l14-13h44m-109 33h54l12 12h46m-114 14h62l12-12h43" fill="none" stroke="#3F8588" stroke-width="2"/>
+  <path d="M16 24h60l14 14h39m414 32h62l12-12h43" fill="none" stroke="#69EFD9" stroke-width="4" stroke-dasharray="16 180" class="signal"/>
+  <circle cx="129" cy="38" r="3" fill="#69EFD9"/><circle cx="545" cy="44" r="3" fill="#69EFD9"/>
+  <text x="163" y="37" class="mono">&gt; END OF SESSION</text>
+  <text x="163" y="65" class="muted">SYSTEM READY FOR NEXT CHALLENGE</text>
+  <rect x="557" y="48" width="10" height="18" rx="1" fill="#FFBA75" class="cursor"/>
+</svg>

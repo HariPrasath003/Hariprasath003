@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 156" width="672" height="156" role="img" aria-labelledby="title description">
+  <title id="title">WaveHome</title>
+  <desc id="description">Custom Android TV launcher that groups apps by category. Built with Kotlin · Android View APIs.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#10242D"/><stop offset="1" stop-color="#080F17"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#69EFD9" stroke-opacity=".085"/></pattern>
+  </defs>
+  <style>
+    text{font-family:system-ui,sans-serif;fill:#EDF7FF}
+    .mono,.micro,.muted{font-family:Consolas,'Liberation Mono',monospace}
+    .mono{font-size:23px;font-weight:700}
+    .micro{font-size:17px;letter-spacing:1.3px;fill:#69EFD9}
+    .muted{font-size:21px;fill:#91AABD}
+    .body{font-size:24px}
+    .large{font-size:34px;font-weight:700}
+    .accent{fill:var(--accent,#69EFD9)}
+    .body{font-size:23px}
+  </style>
+  <rect x="1" y="1" width="670" height="154" rx="16" fill="url(#surface)" stroke="#28464F" stroke-width="2"/>
+  <path d="M17 1H103l15 9h36" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".75"/>
+  <path d="M630 155h25q16 0 16-16v-18" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".5"/>
+  <path d="M13 15H147l10 10v106l-10 10H13Z" fill="url(#grid)"/>
+  <path d="M157 24v108M567 19h51l11 11h27" stroke="#69EFD9" stroke-opacity=".32" fill="none"/>
+  <circle cx="649" cy="30" r="3" fill="#69EFD9"/>
+  <g transform="translate(19 18)"><path d="M16 41h90v51H16Zm37 59h16m-8-8v8M29 57h23v20H29Zm32 0h14v7H61Zm0 13h14v7H61Zm21-13h11v7H82Zm0 13h11v7H82Z" fill="none" stroke="#69EFD9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 35l16-13 16 13m-55 9v-8m81 57v5" fill="none" stroke="#69EFD9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="177" y="42" class="large">WaveHome</text>
+  <text x="178" y="70" class="body">Custom Android TV launcher</text>
+  <text x="178" y="94" class="body">that groups apps by category.</text>
+  <path d="M178 104h317" stroke="#69EFD9" stroke-opacity=".43"/>
+  <text x="178" y="125" class="mono accent" style="--accent:#69EFD9;font-size:21px">Kotlin · Android View APIs</text>
+  <path d="M604 127h21l9-9h21" fill="none" stroke="#294953" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
