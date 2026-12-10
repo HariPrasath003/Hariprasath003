@@ -47,6 +47,14 @@ Tools from my personal projects and earlier Java full-stack internship.
 
 ![Wipro, Developer. March 2026 to present. Bengaluru, India. Full-time, hybrid. Mainframe development. Infosys Springboard, Java Software Developer Intern. March to June 2024. Remote. Java Full Stack and Spring Framework.](assets/career.svg)
 
+## GitHub activity
+
+[Public repositories](https://github.com/HariPrasath003?tab=repositories)
+
+![Public GitHub statistics dashboard. Public repositories, stars, followers and languages ranked by detected code bytes. Contribution totals and streaks cover the last 365 completed UTC days.](https://raw.githubusercontent.com/HariPrasath003/Hariprasath003/generated-assets/statistics.svg)
+
+![Animated snake that follows 365 days of public GitHub contributions. Brighter teal squares indicate more contributions.](https://raw.githubusercontent.com/HariPrasath003/Hariprasath003/generated-assets/contribution-snake.svg)
+
 ## Contact
 
 [![Hariprasath R on LinkedIn](assets/contact-linkedin.svg)](https://www.linkedin.com/in/hariprasath15/)
