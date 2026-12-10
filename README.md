@@ -1,4 +1,4 @@
-![Hariprasath R — Mainframe developer at Wipro, Bengaluru. COBOL, JCL and PL/I.](assets/mainframe.svg)
+![Hariprasath R — Mainframe developer at Wipro, Bengaluru. COBOL, JCL and PL/I.](assets/mainframe-v2.svg)
 
 [LinkedIn](https://www.linkedin.com/in/hariprasath15/)　 /　 [Public repositories](https://github.com/HariPrasath003?tab=repositories)　 /　 [Personal lab](#personal-lab)
 
