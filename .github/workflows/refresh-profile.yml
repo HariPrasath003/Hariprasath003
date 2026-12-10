@@ -44,8 +44,12 @@ jobs:
             git -C "$destination" switch --orphan generated-assets
           fi
 
-          cp -- "$RUNNER_TEMP/profile-graphics/statistics.svg" "$RUNNER_TEMP/profile-graphics/contribution-snake.svg" "$destination/"
-          git -C "$destination" add -- statistics.svg contribution-snake.svg
+          files=(statistics-v2.svg statistics-v2-narrow.svg contribution-snake-v2.svg contribution-snake-v2-narrow.svg)
+          (
+            cd "$RUNNER_TEMP/profile-graphics"
+            cp -- "${files[@]}" "$destination/"
+          )
+          git -C "$destination" add -- "${files[@]}"
           if git -C "$destination" diff --cached --quiet; then
             echo "Generated graphics are already current."
             exit 0

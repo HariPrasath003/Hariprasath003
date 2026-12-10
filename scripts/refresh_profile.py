@@ -8,6 +8,7 @@ from datetime import UTC, date, datetime, timedelta
 from html import escape
 from math import hypot
 from pathlib import Path
+from textwrap import wrap
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -15,8 +16,13 @@ from xml.etree import ElementTree
 
 LOGIN = "HariPrasath003"
 API = "https://api.github.com"
-WIDTH = 672
-COLORS = ("#122831", "#195159", "#217876", "#38B1A0", "#69EFD9")
+BACKGROUND = "#08090B"
+CARD = "#101216"
+BORDER = "#25282E"
+PRIMARY = "#D4D7DC"
+SECONDARY = "#999FA9"
+ACCENT = "#71958E"
+ACTIVITY_OPACITY = (0, .38, .58, .78, 1)
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 CALENDAR_QUERY = """
 query ProfileCalendar($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -120,27 +126,27 @@ def streaks(days):
     return current, longest
 
 
-def text(x, y, value, size=22, color="#EDF7FF", extra=""):
+def text(x, y, value, size=13, color=PRIMARY, extra=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}"{extra}>{escape(str(value))}</text>'
 
 
-def surface(height, title, description, content, css=""):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" height="{height}" role="img" aria-labelledby="title description">
+def surface(width, height, title, description, content, css=""):
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-labelledby="title description">
   <title id="title">{escape(title)}</title>
   <desc id="description">{escape(description)}</desc>
-  <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#10242D"/><stop offset="1" stop-color="#080F17"/></linearGradient></defs>
   <style>
-    text {{ font-family:Consolas,'Liberation Mono',monospace; }}
+    text {{ font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif; }}
+    .mono {{ font-family:'JetBrains Mono',Consolas,monospace; }}
     {css}
   </style>
-  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="16" fill="url(#surface)" stroke="#28464F" stroke-width="2"/>
-  <path d="M17 1h86l15 9h36m475 {height - 11}h25q16 0 16-16v-18" stroke="#69EFD9" stroke-width="2" fill="none" opacity=".6"/>
+  <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="7.5" fill="{CARD}" stroke="{BORDER}"/>
   {content}
 </svg>
 '''
 
 
-def statistics_svg(stats, days, updated):
+def statistics_svg(stats, days, updated, *, narrow=False):
+    width = 312 if narrow else 768
     repos, stars, followers, languages = stats
     total = sum(count for _, (count, _) in days)
     current, longest = streaks(days)
@@ -148,54 +154,64 @@ def statistics_svg(stats, days, updated):
         ("Public repos", repos), ("Stars received", stars), ("Followers", followers),
         ("Contributions", total), ("Current streak", f"{current}d"), ("Longest streak", f"{longest}d"),
     )
-    panels = []
+    column_width = 96 if narrow else 124
+    columns = 3 if narrow else 6
+    panels = [
+        text(14, 25, "Public snapshot", 15, extra=' font-weight="600"'),
+        text(width - 14, 24, f"Updated {updated}", 11, SECONDARY, ' text-anchor="end"'),
+        f'<path d="M14 34H{width - 14}" stroke="{BORDER}"/>',
+    ]
+    separator_y = 121 if narrow else 83
+    for column in range(1, columns):
+        x = 9 + column_width * column
+        panels.append(f'<path d="M{x} 42V{separator_y - 7}" stroke="{BORDER}"/>')
+    if narrow:
+        panels.append(f'<path d="M14 76H{width - 14}" stroke="{BORDER}"/>')
     for index, (label, value) in enumerate(metrics):
-        x = 19 + (index % 3) * 213
-        y = 58 + (index // 3) * 85
+        x = 14 + (index % columns) * column_width
+        y = 51 + (index // columns) * 41
         panels.extend([
-            f'<rect x="{x}" y="{y}" width="207" height="75" rx="8" fill="#10272F" stroke="#29505A"/>',
-            text(x + 12, y + 24, label, 20, "#91AABD"),
-            text(x + 12, y + 60, value, 32, "#69EFD9" if index < 3 else "#FFBA75", ' font-weight="bold"'),
+            text(x, y, label, 12, SECONDARY),
+            text(x, y + 19, value, 17, extra=' font-weight="600"'),
         ])
     names = ", ".join(languages)
-    language_lines = []
-    for language in languages:
-        line = f"{language_lines[-1]}  /  {language}" if language_lines else language
-        if language_lines and len(line) <= 48:
-            language_lines[-1] = line
-        else:
-            language_lines.append(language)
-    if languages:
-        panels.append(text(20, 291, "Top languages by detected code bytes", 21, "#69EFD9"))
-        panels.extend(text(20, 319 + index * 25, line, 21) for index, line in enumerate(language_lines))
     period = f"{days[0][0]} to {days[-1][0]}"
+    panels.append(f'<path d="M14 {separator_y}H{width - 14}" stroke="{BORDER}"/>')
+    panels.append(text(14, separator_y + 19, f"Contributions · {period} UTC", 11.5, PRIMARY))
+    panels.append(text(14, separator_y + 36, "Stars and languages exclude forks.", 11.5, SECONDARY))
+
+    height = separator_y + 47
+    if names:
+        label = "Top languages by detected code bytes"
+        lines = wrap(" / ".join(languages), width=43 if narrow else 93, break_long_words=False)
+        panels.append(text(14, separator_y + 57, label, 11.5, SECONDARY))
+        for index, row in enumerate(lines):
+            panels.append(text(14, separator_y + 74 + index * 16, row, 12, ACCENT))
+        height = separator_y + 70 + len(lines) * 16
     desc = ", ".join(f"{label}: {value}" for label, value in metrics)
     desc += f". Contribution period: {period} (UTC). Updated {updated} UTC."
     if names:
         desc += f" Top languages by detected code bytes: {names}."
-    return surface(
-        280 + (len(language_lines) + 1) * 25 if languages else 274,
-        "Public GitHub statistics", desc,
-        "\n  ".join([
-            text(20, 37, "PUBLIC GITHUB ACTIVITY", 25, extra=' font-weight="bold"'),
-            text(651, 35, f"UPDATED {updated}", 17, "#91AABD", ' text-anchor="end"'),
-            *panels[:18],
-            text(20, 242, f"Contributions · {period} UTC", 21, "#EDF7FF"),
-            text(20, 265, "Stars and languages exclude forks.", 19, "#91AABD"),
-            *panels[18:],
-        ]),
-    )
+    return surface(width, height, "Public GitHub statistics", desc, "\n  ".join(panels))
 
 
-def snake_svg(days):
-    # Plot the year in two rows of weeks. Use the same path and distance for the animal and tile timing.
+def snake_svg(days, *, narrow=False):
+    # Use the same routed distance for the visible snake and tile timing at either width.
+    width = 312 if narrow else 768
+    weeks_per_row = 27 if narrow else 54
+    first_x, week_step, day_step = (32, 10, 9) if narrow else (43, 13.2, 11)
+    tile_size = 7 if narrow else 9
+    row_height = 88
+    footer_y = 207 if narrow else 139
     first = days[0][0]
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
     weeks = {}
-    for when, (count, level) in days:
+    for when, (_, level) in days:
         week, weekday = divmod((when - sunday).days, 7)
-        row, col = divmod(week, 27)
-        weeks.setdefault(week, []).append((65 + col * 21, 88 + row * 190 + weekday * 20, when, level))
+        row, col = divmod(week, weeks_per_row)
+        x = first_x + col * week_step
+        y = 53 + row * row_height + weekday * day_step
+        weeks.setdefault(week, []).append((x, y, when, level))
 
     route = []
     traveled = 0.0
@@ -211,30 +227,32 @@ def snake_svg(days):
         route.append((x, y))
 
     for week, column in weeks.items():
-        row, col = divmod(week, 27)
+        row, col = divmod(week, weeks_per_row)
         x = column[0][0]
         month = column[0][2].month
-        if col == 0 or (month != displayed_month and x - month_x >= 42):
-            months.append(text(x - 8, 69 + row * 190, MONTHS[month - 1], 19, "#91AABD"))
+        if col == 0 or (month != displayed_month and x - month_x >= 24):
+            months.append(text(x - 4, 42 + row * row_height, MONTHS[month - 1], 10.5, SECONDARY))
             displayed_month, month_x = month, x
         if col == 0:
             day_labels.extend(
-                text(46, 93 + row * 190 + offset, label, 16, "#91AABD", ' text-anchor="end"')
-                for offset, label in [(20, "Mon"), (60, "Wed"), (100, "Fri")]
+                text(first_x - 9, 56 + row * row_height + offset * day_step, label, 9, SECONDARY, ' text-anchor="end"')
+                for offset, label in [(1, "Mon"), (3, "Wed"), (5, "Fri")]
             )
-        if week == 27:
+        if narrow and week == weeks_per_row:
             y = route[-1][1]
-            for point in [(637, y), (637, 236), (65, 236)]:
+            edge = width - 9
+            for point in [(edge, y), (edge, 114), (first_x, 114)]:
                 add_point(*point)
         if week % 2:
             column.reverse()
         for x, y, _, level in column:
             add_point(x, y)
-            tiles.append(f'<rect x="{x - 8}" y="{y - 8}" width="16" height="16" rx="3" fill="{COLORS[0]}"/>')
+            tile = f'<rect x="{x - tile_size / 2:g}" y="{y - tile_size / 2:g}" width="{tile_size}" height="{tile_size}" rx="1.6"'
+            tiles.append(f'{tile} fill="{BACKGROUND}" stroke="{BORDER}" stroke-width=".7"/>')
             if level:
-                dots.append((traveled, f'<rect x="{x - 8}" y="{y - 8}" width="16" height="16" rx="3" fill="{COLORS[level]}"'))
+                dots.append((traveled, f'{tile} fill="{ACCENT}" fill-opacity="{ACTIVITY_OPACITY[level]}"'))
 
-    path = "M" + " L".join(f"{x} {y}" for x, y in route)
+    path = "M" + " L".join(f"{x:g} {y:g}" for x, y in route)
     duration = 34
     still = [tag + "/>" for _, tag in dots]
     active = []
@@ -242,27 +260,28 @@ def snake_svg(days):
         eaten = max(0.001, distance / traveled * .88 - .18 / duration)
         active.append(f'{tag}><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;{eaten:.6f};{eaten + .002:.6f};.94;1" dur="{duration}s" repeatCount="indefinite"/></rect>')
     snake = [
-        f'<circle r="{2.7 + index * .35:.2f}" fill="{color}" opacity="0">'
+        f'<circle r="{1.1 + index * .29:.2f}" fill="{ACCENT}" fill-opacity="{.23 + index * .11:.2f}" opacity="0">'
         f'<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.015;.87;.92;1" '
         f'begin="-{index * .025:.3f}s" dur="{duration}s" repeatCount="indefinite"/>'
         f'<animateMotion calcMode="linear" keyPoints="0;1;1" keyTimes="0;.88;1" '
         f'begin="-{index * .025:.3f}s" dur="{duration}s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>'
-        for index, color in enumerate(("#396F69", "#437E75", "#519489", "#5AAFA0", "#69C7B1", "#69EFD9", "#B0F2CF", "#FFBA75"))
+        for index in range(8)
     ]
     period = f"{first} to {days[-1][0]}"
-    legend = [text(486, 438, "Less", 16, "#91AABD"), text(609, 438, "More", 16, "#91AABD")]
-    legend.extend(
-        f'<rect x="{532 + index * 14}" y="426" width="11" height="11" rx="2" fill="{color}"/>'
-        for index, color in enumerate(COLORS)
-    )
+    legend_x = width - 112
+    legend = [text(legend_x, footer_y, "Less", 10, SECONDARY), text(width - 40, footer_y, "More", 10, SECONDARY)]
+    for index, opacity in enumerate(ACTIVITY_OPACITY):
+        tile = f'<rect x="{legend_x + 24 + index * 9}" y="{footer_y - 7}" width="7" height="7" rx="1"'
+        legend.append(f'{tile} fill="{BACKGROUND}" stroke="{BORDER}"/>')
+        if opacity:
+            legend.append(f'{tile} fill="{ACCENT}" fill-opacity="{opacity}"/>')
     return surface(
-        452, "GitHub contribution snake",
+        width, footer_y + 14, "GitHub contribution snake",
         f"Public GitHub contribution calendar for {LOGIN}, {period} UTC. A snake eats highlighted contribution squares. The static view shows the entire calendar.",
         "\n  ".join([
             f'<defs><path id="route" d="{path}"/></defs>',
-            text(20, 36, "CONTRIBUTION SNAKE", 25, extra=' font-weight="bold"'),
-            text(20, 439, f"{period} UTC", 20, "#91AABD"),
-            '<path d="M65 236H637" stroke="#23444C" stroke-dasharray="3 5"/>',
+            text(14, 25, "Contribution snake", 15, extra=' font-weight="600"'),
+            text(14, footer_y, f"{period} UTC", 10.5 if narrow else 11.5, SECONDARY),
             *day_labels, *months, *tiles,
             '<g class="still">', *still, '</g>',
             '<g class="motion">', *active, *snake, '</g>', *legend,
@@ -282,10 +301,10 @@ def main(destination):
     today = datetime.now(UTC).date()
     days = public_calendar(today, token)
     stats = public_repository_stats()
-    files = {
-        "statistics.svg": statistics_svg(stats, days, today),
-        "contribution-snake.svg": snake_svg(days),
-    }
+    files = {}
+    for suffix, narrow in (("", False), ("-narrow", True)):
+        files[f"statistics-v2{suffix}.svg"] = statistics_svg(stats, days, today, narrow=narrow)
+        files[f"contribution-snake-v2{suffix}.svg"] = snake_svg(days, narrow=narrow)
     for contents in files.values():
         ElementTree.fromstring(contents)
     destination.mkdir(parents=True, exist_ok=True)
@@ -293,7 +312,7 @@ def main(destination):
         temporary = destination / f".{filename}.tmp"
         temporary.write_text(contents, encoding="utf-8", newline="\n")
         temporary.replace(destination / filename)
-    print(f"Validated both graphics for {days[0][0]} through {days[-1][0]} UTC.")
+    print(f"Validated desktop and narrow graphics for {days[0][0]} through {days[-1][0]} UTC.")
 
 
 if __name__ == "__main__":
