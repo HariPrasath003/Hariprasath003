@@ -8,6 +8,8 @@
   <img src="assets/refined/terminal.svg" alt="Terminal session for Hariprasath R. Developer at Wipro in Bengaluru, India. Mainframe engineering. Personal lab for Android, desktop, web and creative coding. Building software beyond the mainframe.">
 </picture>
 
+[Portfolio](https://hariprasath003.github.io/)
+
 #### Mainframe engineering
 
 My day-to-day toolkit at Wipro.
